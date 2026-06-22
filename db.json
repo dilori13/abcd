@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "nextOrderNumber": 1249
+  },
+  "statusLabels": {
+    "accepted": "Принят",
+    "diagnostics": "В диагностике",
+    "repair": "В ремонте",
+    "ready": "Готов",
+    "issued": "Выдан",
+    "cancelled": "Отменён"
+  },
+  "staff": [
+    {
+      "id": "kasyanov",
+      "name": "Касьянов Д.В.",
+      "position": "заказы, склад, сборки ПК"
+    },
+    {
+      "id": "molchanov",
+      "name": "Молчанов А.В.",
+      "position": "услуги, ремонт, настройка техники"
+    }
+  ],
+  "sessions": [],
+  "users": [
+    {
+      "id": "user-admin",
+      "role": "admin",
+      "nickname": "Рестарт ПК",
+      "email": "admin@restart.pc",
+      "phone": "+7 (924) 007-67-77",
+      "passwordHash": "030d8d5c5874ed02fc990cb1400689d14918f2ddd9bd0f4b02b37924a11c1ba3",
+      "createdAt": "2026-02-13"
+    },
+    {
+      "id": "user-ilya",
+      "role": "client",
+      "nickname": "Илья Городнев",
+      "email": "ilya2006@mail.ru",
+      "phone": "+7 (924) 111-22-33",
+      "passwordHash": "0f4726f1d672e3f61749a6454d619b1d782c923d661a0fa7edb446ab42ef5c96",
+      "createdAt": "2026-02-10"
+    },
+    {
+      "id": "user-petrov",
+      "role": "client",
+      "nickname": "Петров А.В.",
+      "email": "petrov@example.ru",
+      "phone": "+7 (924) 123-45-67",
+      "passwordHash": "2c350e382c46ee989e2844ec4cc30a14fdb7cacfb4a3abc6c41d39e5187f0290",
+      "createdAt": "2026-02-11"
+    },
+    {
+      "id": "user-sidorova",
+      "role": "client",
+      "nickname": "Сидорова Е.П.",
+      "email": "sidorova@example.ru",
+      "phone": "+7 (924) 777-88-99",
+      "passwordHash": "2c350e382c46ee989e2844ec4cc30a14fdb7cacfb4a3abc6c41d39e5187f0290",
+      "createdAt": "2026-02-12"
+    }
+  ],
+  "products": [
+    {
+      "id": "pc-gaming-beast",
+      "title": "Gaming Beast",
+      "price": 450000,
+      "quantity": 3,
+      "stock": "В наличии",
+      "cpu": "Intel i9-14900K",
+      "gpu": "RTX 4090",
+      "ram": "32GB DDR5",
+      "storage": "2TB NVMe SSD",
+      "description": "Максимальная игровая сборка для 4K, стриминга и тяжёлых задач.",
+      "image": "/assets/products/gaming-beast.svg"
+    },
+    {
+      "id": "pc-office-pro",
+      "title": "Office Pro",
+      "price": 120000,
+      "quantity": 5,
+      "stock": "В наличии",
+      "cpu": "Intel i5-13600",
+      "gpu": "RTX 4060",
+      "ram": "16GB DDR5",
+      "storage": "512GB SSD",
+      "description": "Тихий и быстрый компьютер для офиса, учёбы и повседневной работы.",
+      "image": "/assets/products/office-pro.svg"
+    },
+    {
+      "id": "pc-budget-builder",
+      "title": "Budget Builder",
+      "price": 85000,
+      "quantity": 4,
+      "stock": "В наличии",
+      "cpu": "AMD Ryzen 5 5600X",
+      "gpu": "RTX 3060",
+      "ram": "16GB DDR4",
+      "storage": "500GB SSD",
+      "description": "Сбалансированная сборка для Full HD игр и домашнего использования.",
+      "image": "/assets/products/budget-builder.svg"
+    },
+    {
+      "id": "pc-ryzen-power",
+      "title": "Ryzen Power",
+      "price": 280000,
+      "quantity": 2,
+      "stock": "В наличии",
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RTX 5060Ti",
+      "ram": "32GB DDR5 6200MHz",
+      "storage": "1TB SSD",
+      "description": "Мощная сборка на Ryzen для игр, монтажа и работы с графикой.",
+      "image": "/assets/products/ryzen-power.svg"
+    },
+    {
+      "id": "pc-high-end-gaming",
+      "title": "High-End Gaming",
+      "price": 210000,
+      "quantity": 1,
+      "stock": "В наличии",
+      "cpu": "Ryzen 5 5500",
+      "gpu": "RTX 3070 Ti",
+      "ram": "16GB DDR4",
+      "storage": "1TB SSD",
+      "description": "Производительная игровая сборка с запасом под современные проекты.",
+      "image": "/assets/products/high-end-gaming.svg"
+    },
+    {
+      "id": "pc-workstation-ultra",
+      "title": "Workstation Ultra",
+      "price": 750000,
+      "quantity": 0,
+      "stock": "Нет в наличии",
+      "cpu": "Intel Xeon W9-3495X",
+      "gpu": "RTX 6000 Ada",
+      "ram": "128GB DDR5",
+      "storage": "4TB NVMe",
+      "description": "Профессиональная рабочая станция для 3D, рендера и инженерных задач.",
+      "image": "/assets/products/workstation-ultra.svg"
+    }
+  ],
+  "services": [
+    {
+      "id": "service-switch",
+      "title": "Прошивка Nintendo Switch",
+      "category": "Консоли",
+      "price": 5000,
+      "priceText": "от 5 000 ₽",
+      "description": "Прошивка, проверка запуска, консультация и базовая настройка.",
+      "icon": "gamepad"
+    },
+    {
+      "id": "service-vr-meta",
+      "title": "Настройка VR очков Meta",
+      "category": "VR",
+      "price": 5000,
+      "priceText": "от 5 000 ₽",
+      "description": "Подключение аккаунта, Wi-Fi, приложений, ПК и проверка работы VR.",
+      "icon": "vr"
+    },
+    {
+      "id": "service-windows",
+      "title": "Настройка Windows",
+      "category": "ПО",
+      "price": 2500,
+      "priceText": "от 2 500 ₽",
+      "description": "Драйверы, обновления, оптимизация, базовая защита и настройка профиля.",
+      "icon": "monitor"
+    },
+    {
+      "id": "service-software",
+      "title": "Установка ПО",
+      "category": "ПО",
+      "price": 1500,
+      "priceText": "от 1 500 ₽",
+      "description": "Установка программ, офисного пакета, браузеров, архиваторов и утилит.",
+      "icon": "monitor"
+    },
+    {
+      "id": "service-gpu",
+      "title": "Обслуживание видеокарты",
+      "category": "Обслуживание",
+      "price": 3500,
+      "priceText": "от 3 500 ₽",
+      "description": "Чистка, замена термоинтерфейса, проверка температур и стресс-тест.",
+      "icon": "gpu"
+    },
+    {
+      "id": "service-laptop",
+      "title": "Обслуживание ноутбука",
+      "category": "Обслуживание",
+      "price": 3000,
+      "priceText": "от 3 000 ₽",
+      "description": "Разборка, чистка системы охлаждения, замена термопасты и проверка.",
+      "icon": "laptop"
+    },
+    {
+      "id": "service-parts",
+      "title": "Установка комплектующих",
+      "category": "Апгрейд",
+      "price": 1200,
+      "priceText": "от 1 200 ₽",
+      "description": "Установка SSD, RAM, видеокарты, блока питания, кулеров и других деталей.",
+      "icon": "chip"
+    },
+    {
+      "id": "service-build",
+      "title": "Сборка ПК",
+      "category": "Сборка",
+      "price": 5000,
+      "priceText": "от 5 000 ₽",
+      "description": "Сборка компьютера, аккуратная укладка проводов, тесты и настройка.",
+      "icon": "tools"
+    },
+    {
+      "id": "service-data",
+      "title": "Копирование данных",
+      "category": "Данные",
+      "price": 1000,
+      "priceText": "от 1 000 ₽",
+      "description": "Перенос файлов, документов, фото и рабочих данных на новый накопитель.",
+      "icon": "folder"
+    }
+  ],
+  "orders": [
+    {
+      "id": "RP-1248",
+      "userId": "user-petrov",
+      "clientName": "Петров А.В.",
+      "type": "product",
+      "itemId": "pc-gaming-beast",
+      "itemTitle": "Gaming Beast",
+      "amount": 450000,
+      "orderedAt": "2026-02-13T10:30:00.000Z",
+      "partsEta": "2026-02-18",
+      "deliveryEta": "2026-02-22",
+      "status": "repair",
+      "responsibleId": "kasyanov",
+      "comment": "Комплектующие проверены. Выполняется сборка и тестирование."
+    },
+    {
+      "id": "RP-1247",
+      "userId": "user-petrov",
+      "clientName": "Петров А.В.",
+      "type": "service",
+      "itemId": "service-build",
+      "itemTitle": "Сборка ПК",
+      "amount": 5000,
+      "orderedAt": "2026-02-13T09:20:00.000Z",
+      "partsEta": "—",
+      "deliveryEta": "2026-02-14",
+      "status": "ready",
+      "responsibleId": "molchanov",
+      "comment": "Сборка выполнена, устройство ожидает выдачи."
+    },
+    {
+      "id": "RP-1246",
+      "userId": "user-sidorova",
+      "clientName": "Сидорова Е.П.",
+      "type": "service",
+      "itemId": "service-gpu",
+      "itemTitle": "Обслуживание видеокарты",
+      "amount": 3500,
+      "orderedAt": "2026-02-12T16:10:00.000Z",
+      "partsEta": "—",
+      "deliveryEta": "2026-02-14",
+      "status": "diagnostics",
+      "responsibleId": "molchanov",
+      "comment": "Проверка температур, шумов и состояния системы охлаждения."
+    },
+    {
+      "id": "RP-1245",
+      "userId": "user-ilya",
+      "clientName": "Илья Городнев",
+      "type": "product",
+      "itemId": "pc-budget-builder",
+      "itemTitle": "Budget Builder",
+      "amount": 85000,
+      "orderedAt": "2026-02-11T13:45:00.000Z",
+      "partsEta": "2026-02-16",
+      "deliveryEta": "2026-02-19",
+      "status": "accepted",
+      "responsibleId": "kasyanov",
+      "comment": "Заказ принят. Комплектующие зарезервированы на складе."
+    },
+    {
+      "id": "RP-1244",
+      "userId": "user-ilya",
+      "clientName": "Илья Городнев",
+      "type": "service",
+      "itemId": "service-vr-meta",
+      "itemTitle": "Настройка VR очков Meta",
+      "amount": 5000,
+      "orderedAt": "2026-02-10T12:00:00.000Z",
+      "partsEta": "—",
+      "deliveryEta": "2026-02-12",
+      "status": "issued",
+      "responsibleId": "molchanov",
+      "comment": "Настройка выполнена и выдана клиенту."
+    }
+  ]
+}
